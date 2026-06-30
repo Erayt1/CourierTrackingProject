@@ -1,0 +1,26 @@
+﻿<!DOCTYPE html>
+<html>
+<body>
+    <button onclick="sendLocation()">Kurye Hareket Etti (Test Et)</button>
+    <div id="messages"></div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.1/signalr.js"></script>
+    <script>
+        // Backend'deki Hub'a bağlanıyoruz
+        const connection = new signalR.HubConnectionBuilder()
+            .withUrl("/courierHub") // Tam URL yazmak yerine sadece hub ismini yaz
+            .build();
+
+        connection.on("ReceiveLocation", (id, lat, lng) => {
+            document.getElementById("messages").innerHTML += `<p>Kurye ${id} Mersin'de şuraya gitti: ${lat}, ${lng}</p>`;
+        });
+
+        connection.start().then(() => console.log("Bağlantı Başarılı!"));
+
+        function sendLocation() {
+            // Backend'deki SendLocation metodunu tetikliyoruz
+            connection.invoke("SendLocation", 1, 36.81, 34.64);
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+﻿<Project>
+  <ItemGroup>
+    <StaticWebAssetEndpoint Include="_content/CourierTrackingAPI/test.6nke1d6hzf.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\test.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"6nke1d6hzf"},{"Name":"integrity","Value":"sha256-AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys="},{"Name":"label","Value":"_content/CourierTrackingAPI/test.html"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"969"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys=\u0022"},{"Name":"Last-Modified","Value":"Wed, 18 Mar 2026 16:53:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/CourierTrackingAPI/test.html">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\test.html'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"969"},{"Name":"Content-Type","Value":"text/html"},{"Name":"ETag","Value":"\u0022AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys=\u0022"},{"Name":"Last-Modified","Value":"Wed, 18 Mar 2026 16:53:31 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,125 @@
+{
+  "Version": 1,
+  "Hash": "FFIQsozeYp1+Fv5YbFrGOj/iWl7vQUSio2vO2JwDAkE=",
+  "Source": "CourierTrackingAPI",
+  "BasePath": "_content/CourierTrackingAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "CourierTrackingAPI\\wwwroot",
+      "Source": "CourierTrackingAPI",
+      "ContentRoot": "C:\\Users\\erayt\\source\\repos\\CourierTrackingAPI\\wwwroot\\",
+      "BasePath": "_content/CourierTrackingAPI",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "C:\\Users\\erayt\\source\\repos\\CourierTrackingAPI\\wwwroot\\test.html",
+      "SourceId": "CourierTrackingAPI",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\erayt\\source\\repos\\CourierTrackingAPI\\wwwroot\\",
+      "BasePath": "_content/CourierTrackingAPI",
+      "RelativePath": "test#[.{fingerprint}]?.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "6nke1d6hzf",
+      "Integrity": "AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\test.html"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "test.6nke1d6hzf.html",
+      "AssetFile": "C:\\Users\\erayt\\source\\repos\\CourierTrackingAPI\\wwwroot\\test.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "969"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 18 Mar 2026 16:53:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "6nke1d6hzf"
+        },
+        {
+          "Name": "label",
+          "Value": "test.html"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys="
+        }
+      ]
+    },
+    {
+      "Route": "test.html",
+      "AssetFile": "C:\\Users\\erayt\\source\\repos\\CourierTrackingAPI\\wwwroot\\test.html",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "969"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/html"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Wed, 18 Mar 2026 16:53:31 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "no-cache"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-AvUpDLFlbAJZefnA56iWS/jjUTF6n3gXOTM4aiOLbys="
+        }
+      ]
+    }
+  ]
+}
